@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+
+:root {
+	--orange: #f54c00;
+	--light-orange: #fef1eb;
+	--light-gray: #f9fafd;
+	--brand-green: #3f9772; /* #648173; */
+	--btn-green: #6a9575;
+	--accent-green: #b2f0ba;
+}
+
+body {
+	font-family: "Bricolage Grotesque", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-variation-settings: "wdth" 100;
+	background-color: #f8f4f2;
+}
+
+a,
+a:hover,
+a:focus {
+	text-decoration: none;
+}
+
+/** **/
+.fs-8p {
+	font-size: 8px;
+}
+.fs-10p {
+	font-size: 10px;
+}
+.fs-12p {
+	font-size: 12px;
+}
+.fs-14p {
+	font-size: 14px;
+}
+.fs-20p {
+	font-size: 20px;
+}
+.text-orange {
+	color: var(--orange);
+}
+.text-gray {
+	color: #8898aa;
+}
+.text-green {
+	color: var(--brand-green);
+}
+.accent-green {
+	color: var(--accent-green);
+}
+.bg-green {
+	background-color: var(--brand-green);
+}
+.btn-orange {
+	background-color: var(--orange);
+	border-color: var(--orange);
+	color: #fff;
+}
+.btn-orange:hover {
+	background-color: transparent;
+	border-color: var(--orange);
+	color: var(--orange);
+}
+.btn-green {
+	background-color: var(--btn-green);
+	border-color: var(--btn-green);
+	color: #fff;
+}
+.btn-green:hover {
+	background-color: transparent;
+	border-color: var(--btn-green);
+	color: var(--btn-green);
+}
+
+/** Page ---------**/
+.wrapper {
+	max-width: 600px;
+	min-height: 100vh;
+	margin: 0 auto;
+}
+.page-wrap {
+	max-width: 600px;
+	margin: 0 auto;
+}
+.header-grid {
+	display: grid;
+	grid-template-columns: 20px 1fr 20px;
+	gap: 16px;
+	align-items: center;
+}
+
+/** Main **/
+/**/
+
+/** Home Page ---------**/
+.evaluation-card {
+	display: grid;
+	grid-template-columns: 100px 1fr 26px;
+	gap: 16px;
+}
+.evaluation-card img {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 4px;
+}
+/**/
+.emp-img img {
+	width: 150px;
+	height: 150px;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 4px;
+}
+
+/** Employee Barcode Scan Page ---------**/
+.scanner-box video {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	z-index: 1;
+}
+.scanner-box .scan-frame {
+	position: absolute;
+	top: 10%;
+	left: 10%;
+	width: 80%;
+	height: 80%;
+	z-index: 2;
+}
+.scanner-box .corner {
+	position: absolute;
+	width: 40px;
+	height: 40px;
+	border: 4px solid var(--accent-green);
+}
+.scanner-box .tl {
+	top: 0;
+	left: 0;
+	border-right: 0;
+	border-bottom: 0;
+	border-top-left-radius: 15px;
+}
+.scanner-box .tr {
+	top: 0;
+	right: 0;
+	border-left: 0;
+	border-bottom: 0;
+	border-top-right-radius: 15px;
+}
+.scanner-box .bl {
+	bottom: 0;
+	left: 0;
+	border-right: 0;
+	border-top: 0;
+	border-bottom-left-radius: 15px;
+}
+.scanner-box .br {
+	bottom: 0;
+	right: 0;
+	border-left: 0;
+	border-top: 0;
+	border-bottom-right-radius: 15px;
+}
+
+/** Evaluation Checklist Page ---------**/
+.checklist-line {
+	display: grid;
+	grid-template-columns: 20px 1fr 20px;
+	gap: 10px;
+	align-items: center;
+}
+
+/** Acknowledgment Page ---------**/
+.sign-input {
+	width: 100%;
+	height: 100px;
+}
+
+/** Submission Page ---------**/
+.success-img {
+	position: relative;
+	width: 100px;
+	height: 100px;
+}
+.success-img img {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	object-position: center;
+}
+.success-img::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	left: 50%;
+	top: 50%;
+	transform: translateX(-50%) translateY(-50%);
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: var(--accent-green);
+	border-radius: 50%;
+	animation: pulse-border 1500ms ease-out infinite;
+}
+@keyframes pulse-border {
+	0% {
+		transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+		opacity: 1;
+	}
+	100% {
+		transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.5);
+		opacity: 0;
+	}
+}
+
+/**  Page ---------**/
+/**  Page ---------**/
+/**  Page ---------**/
+/**  Page ---------**/
+/**/
+/**/
+/**/
+/**/
+/**/
+/**/

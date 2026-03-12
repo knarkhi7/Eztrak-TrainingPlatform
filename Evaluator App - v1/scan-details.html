@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+		<title>Welcome to EZTRAK</title>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="wrapper vstack align-items-stretch">
+			<!-- Header -->
+			<header class="page-header">
+				<div class="header-grid p-3">
+					<a class="link-dark fs-6 lh-1" href="employee-barcode-scan.html"><i class="fa-solid fa-chevron-left"></i></a>
+					<h4 class="fs-20p text-center m-0">Scan Detail</h4>
+				</div>
+			</header>
+
+			<!--  -->
+			<div class="info-banner p-3 bg-green hstack gap-3 mb-3">
+				<span class="accent-green fs-20p">
+					<i class="fa-solid fa-circle-exclamation"></i>
+				</span>
+				<p class="text-white fs-14p m-0">Please verify employee information before starting the evaluation.</p>
+			</div>
+
+			<div class="flex-grow-1 px-3">
+				<div class="-box bg-white rounded shadow-sm p-2">
+					<div class="emp-img mb-3 text-center">
+						<img class="" src="images/user-1.jpg" alt="" />
+					</div>
+					<div class="hstack gap-3 justify-content-between">
+						<p class="fs-12p text-secondary mb-0">Employee ID</p>
+						<p class="fs-14p m-0">JS-1985</p>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="hstack gap-3 justify-content-between">
+						<p class="fs-12p text-secondary mb-0">Employee Name</p>
+						<p class="fs-14p m-0">John Smith</p>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="hstack gap-3 justify-content-between">
+						<p class="fs-12p text-secondary mb-0">Company Name</p>
+						<p class="fs-14p m-0">ABC Contracting</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="px-3 py-4 text-center">
+				<a class="btn btn-green w-100 py-2" href="evaluation-checklist.html">Start Evaluation</a>
+			</div>
+		</div>
+
+		<!-- JavaScript -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>

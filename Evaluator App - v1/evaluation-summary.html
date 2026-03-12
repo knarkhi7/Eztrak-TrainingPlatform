@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+		<title>Welcome to EZTRAK</title>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="wrapper vstack align-items-stretch">
+			<!-- Header -->
+			<header class="page-header">
+				<div class="header-grid p-3">
+					<a class="link-dark fs-6 lh-1" href="evaluation-checklist.html"><i class="fa-solid fa-chevron-left"></i></a>
+					<h4 class="fs-20p text-center m-0">Evaluation Summary</h4>
+				</div>
+			</header>
+
+			<!--  -->
+			<div class="flex-grow-1 px-3">
+				<div class="-box bg-white rounded shadow-sm p-2 mb-3 fs-14p">
+					<div class="">
+						<p class="text-secondary mb-2">Passed</p>
+						<ul class="m-0">
+							<li class="">Review assigned work order, asset ID and location before starting</li>
+							<li class="">Confirm required PPE, tools and device are present and ready</li>
+							<li class="">Verify jobsite is safe to access and free of immediate hazards</li>
+						</ul>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="">
+						<p class="text-secondary mb-2">Needs Improvement</p>
+						<ul class="m-0">
+							<li class="">Locate the correct valve and confirm asset tag or ID matches assignment</li>
+							<li class="">Inspect visible condition of valve, box, cover and surrounding area</li>
+							<li class="">Confirm valve is accessible and note any obstruction, damage or abnormal condition</li>
+						</ul>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="">
+						<p class="text-secondary mb-2">Failed</p>
+						<ul class="m-0">
+							<li class="">Capture required photos, notes and checklist responses in the app</li>
+						</ul>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="">
+						<p class="text-secondary mb-2">Not Observed</p>
+						<ul class="m-0">
+							<li class="">Close out the evaluation by recording final status and any follow-up needed</li>
+						</ul>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="">
+						<p class="text-secondary mb-2">Note</p>
+						<p class="px-2 py-1 bg-secondary-subtle rounded-2 mb-0">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Similique, dicta!</p>
+					</div>
+					<hr class="border-secondary-subtle my-2" />
+					<div class="">
+						<p class="text-secondary mb-2">Attachments</p>
+						<div class="row g-2">
+							<div class="col-3"><img class="img-fluid" src="images/sample-001.jpg" alt="" /></div>
+							<div class="col-3"><img class="img-fluid" src="images/sample-002.jpg" alt="" /></div>
+							<div class="col-3"><img class="img-fluid" src="images/sample-001.jpg" alt="" /></div>
+							<div class="col-3"><img class="img-fluid" src="images/sample-002.jpg" alt="" /></div>
+							<div class="col-3"><img class="img-fluid" src="images/sample-001.jpg" alt="" /></div>
+							<div class="col-3"><img class="img-fluid" src="images/sample-002.jpg" alt="" /></div>
+						</div>
+					</div>
+				</div>
+
+				<div class="-box bg-white rounded shadow-sm p-2 fs-14p">
+					<form action="">
+						<div class="mb-3">
+							<label class="form-label text-secondary" for="">Result</label>
+							<select class="form-select fs-14p" name="" id="">
+								<option value="">Pass</option>
+								<option value="">Pass with Coaching</option>
+								<option value="">Fail</option>
+								<option value="">Observation Only</option>
+							</select>
+						</div>
+						<div class="mb-3">
+							<label class="form-label text-secondary" for="">Comment</label>
+							<textarea class="form-control fs-14p" name="" id="" rows="3"></textarea>
+						</div>
+						<div class="mb-3">
+							<label class="form-label text-secondary" for="">Re-evaluation Required</label>
+							<div class="row">
+								<div class="col-6">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="rEvaluationRadio" id="rEvaluationRadio1" />
+										<label class="form-check-label" for="rEvaluationRadio1"> Yes </label>
+									</div>
+								</div>
+								<div class="col-6">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="rEvaluationRadio" id="rEvaluationRadio2" />
+										<label class="form-check-label" for="rEvaluationRadio2"> No </label>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="">
+							<label class="form-label text-secondary" for="">Follow-up Date (If Needed)</label>
+							<input class="form-control fs-14p" type="date" />
+						</div>
+					</form>
+				</div>
+			</div>
+
+			<div class="px-3 py-4 text-center">
+				<a class="btn btn-green w-100 py-2" href="acknowledgment.html">Submit</a>
+			</div>
+		</div>
+
+		<!-- JavaScript -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>

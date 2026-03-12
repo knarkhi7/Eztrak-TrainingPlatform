@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+		<title>Welcome to EZTRAK</title>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="wrapper vstack align-items-stretch">
+			<!-- Header -->
+			<header class="page-header">
+				<div class="header-grid p-3">
+					<a class="link-dark fs-6 lh-1" href="evaluation-detail.html"><i class="fa-solid fa-chevron-left"></i></a>
+					<h4 class="fs-20p text-center m-0">Employee Barcode Scan</h4>
+				</div>
+			</header>
+
+			<!--  -->
+			<div class="info-banner p-3 bg-green hstack gap-3">
+				<span class="accent-green fs-20p">
+					<i class="fa-solid fa-circle-exclamation"></i>
+				</span>
+				<p class="text-white fs-14p m-0">Please scan the employee QR badge to verify their identity before starting the evaluation.</p>
+			</div>
+
+			<div class="scanner-box bg-dark position-relative flex-grow-1">
+				<video id="scannerCam" autoplay playsinline muted></video>
+
+				<div class="scan-frame">
+					<span class="corner tl"></span>
+					<span class="corner tr"></span>
+					<span class="corner bl"></span>
+					<span class="corner br"></span>
+				</div>
+			</div>
+
+			<div class="px-3 py-4 text-center">
+				<a class="btn btn-green w-100 py-2" href="scan-details.html">View Details</a>
+			</div>
+		</div>
+
+		<!-- JavaScript -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+		<script src="js/main.js"></script>
+
+		<script>
+			/** Scanner Camera ****************/
+			const video = document.getElementById("scannerCam");
+			async function startCamera() {
+				try {
+					const stream = await navigator.mediaDevices.getUserMedia({
+						video: {
+							facingMode: "environment",
+						},
+						audio: false,
+					});
+					video.srcObject = stream;
+				} catch (error) {
+					alert("Camera access denied or not supported");
+				}
+			}
+			document.addEventListener("DOMContentLoaded", startCamera);
+		</script>
+	</body>
+</html>

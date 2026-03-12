@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+
+		<title>Welcome to EZTRAK</title>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="wrapper vstack align-items-stretch">
+			<!-- Header -->
+			<header class="page-header">
+				<div class="header-grid p-3">
+					<a class="link-dark fs-6 lh-1" href="evaluation-checklist.html"><i class="fa-solid fa-chevron-left"></i></a>
+					<h4 class="fs-20p text-center m-0">Checklist Response</h4>
+				</div>
+			</header>
+
+			<!--  -->
+			<div class="flex-grow-1 px-3">
+				<div class="-box bg-white rounded shadow-sm p-2">
+					<p class="fs-14p text-secondary mb-0">Review assigned work order, asset ID and location</p>
+					<hr class="border-secondary-subtle my-2" />
+
+					<div class="response-form fs-14p">
+						<form action="">
+							<div class="row row-gap-2 mb-3">
+								<div class="col-4">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="responseRadio" id="responseRadio1" />
+										<label class="form-check-label" for="responseRadio1"> Pass </label>
+									</div>
+								</div>
+								<div class="col-8">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="responseRadio" id="responseRadio2" />
+										<label class="form-check-label" for="responseRadio2"> Needs Improvement </label>
+									</div>
+								</div>
+								<div class="col-4">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="responseRadio" id="responseRadio3" />
+										<label class="form-check-label" for="responseRadio3"> Fail </label>
+									</div>
+								</div>
+								<div class="col-8">
+									<div class="form-check">
+										<input class="form-check-input" type="radio" name="responseRadio" id="responseRadio4" />
+										<label class="form-check-label" for="responseRadio4"> Not Observed </label>
+									</div>
+								</div>
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label text-secondary" for="">Note</label>
+								<textarea class="form-control fs-14p" name="" id="" rows="3"></textarea>
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label text-secondary" for="">Photo</label>
+								<input class="form-control fs-14p" type="file" accept="image/*" capture="environment" />
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label text-secondary" for="">Video</label>
+								<input class="form-control fs-14p" type="file" accept="video/*" capture="environment" />
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label text-secondary" for="">Critical Item</label>
+								<input class="form-control fs-14p" type="text" />
+							</div>
+
+							<div class="">
+								<label class="form-label text-secondary" for="">Required</label>
+								<input class="form-control fs-14p" type="text" />
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+
+			<div class="px-3 py-4 text-center">
+				<a class="btn btn-green w-100 py-2" href="evaluation-checklist.html">Done</a>
+			</div>
+		</div>
+
+		<!-- JavaScript -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>
